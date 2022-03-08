@@ -1,0 +1,10 @@
+h1. Welcome to the CS-301 wiki!
+
+p(((. This is for 20225_CS_301_03_1 at CSU East Bay for the Spring 2022 semester.
+
+**Nothing here is to be directly copied, only looked at for ideas or further approaches to the assignments**
+
+p(((. If it was helpful to you, please throw a star or send me a DM on Discord
+
+| Name |  Discord |
+| Joshua Dunne | ??thething_911#3584?? |
