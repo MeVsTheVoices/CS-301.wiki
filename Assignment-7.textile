@@ -1,0 +1,24 @@
+h1. Project Plan
+
+# Create a simple BST using either ints or templates
+# Unit test
+# Write a driver that uses a file
+# Submit assignment
+
+h3. BST implementation
+
+* Use class with an internal class Node that contains the relevant data and left and right node members
+* Use recursivity for both traversal and insert
+* Provide in order traversal with a function void(data) that allows it to be quickly enqueued
+
+h3. Unit testing
+
+* Simple for loop for [0-100)
+* Assert that we're getting everything back in ascending order, or simply print
+* Provide separate build configuration to avoid conflicts with main()
+
+h3. Driver
+
+* Populate a file with random values that are increasing, maybe std::rand
+* Open that file and check we're good, populate the BST
+* Use the lambda and inorder traversal provided by the BST class to traverse
